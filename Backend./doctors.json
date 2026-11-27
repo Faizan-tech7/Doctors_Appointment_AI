@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Dr Sharma",
+    "speciality": "Cardiologist",
+    "slots": [
+      "10:00 AM",
+      "11:00 AM"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr Khan",
+    "speciality": "Dermatologist",
+    "slots": [
+      "2:00 PM",
+      "4:00 PM"
+    ]
+  }
+]
